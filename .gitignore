@@ -6,6 +6,10 @@ media/gif/
 # Runtime data — users, passkeys, per-user state, session secret
 data/
 
+# Private training exports (Spotter, Strong, Hevy, ...) must never be published
+spotter_workouts.csv
+*.csv
+
 # Local config
 .env
 
